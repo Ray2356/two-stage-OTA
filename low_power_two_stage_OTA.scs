@@ -1,0 +1,83 @@
+// Generated for: spectre
+// Generated on: Dec 17 01:37:17 2024
+// Design library name: OTA
+// Design cell name: twostage
+// Design view name: schematic
+simulator lang=spectre
+global 0
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfres_sa
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfmvar
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rtmom
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_disres
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfesd
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_mim
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_fmom
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfres_rpo
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_m
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfmim
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_res
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_bip
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_bip3
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_dio3
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_3v
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_na
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_dio
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_dio_m
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfind
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_dio_3m
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_bbmvar
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfres_hri
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_3vna
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_dio_dnw
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_3m
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfjvar
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfmos
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfsbd
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfmvar_33
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rfmos33
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=tt_rffmom
+include "/dfs/app/tsmc_icdc/tsmc180/tsmc180_MS_RF_G/PDK/Cadence_OA/t018cmsp018k3_1_0a/1P6M_4X1U_40KUTM_2fF/tsmc18/../models/spectre/cr018gpii_v1d0.scs" section=stat_noise
+
+// Library name: OTA
+// Cell name: twostage
+// View name: schematic
+M8 (IB IB VSS VSS) nch l=2u w=2u m=1 nf=1 sd=540.0n ad=9.6e-13 as=9.6e-13 \
+        pd=4.96u ps=4.96u nrd=0.135 nrs=0.135 sa=480.0n sb=480.0n sca=0 \
+        scb=0 scc=0
+M7 (VOUT IB VSS VSS) nch l=2u w=40u m=25 nf=1 sd=540.0n ad=1.92e-11 \
+        as=1.92e-11 pd=80.96u ps=80.96u nrd=0.00675 nrs=0.00675 sa=480.0n \
+        sb=480.0n sca=0 scb=0 scc=0
+M5 (net10 IB VSS VSS) nch l=2u w=20u m=12 nf=1 sd=540.0n ad=9.6e-12 \
+        as=9.6e-12 pd=40.96u ps=40.96u nrd=0.0135 nrs=0.0135 sa=480.0n \
+        sb=480.0n sca=0 scb=0 scc=0
+M2 (outi VIN\+ net10 VSS) nch l=1u w=12.0u m=38 nf=1 sd=540.0n ad=5.76e-12 \
+        as=5.76e-12 pd=24.96u ps=24.96u nrd=0.0225 nrs=0.0225 sa=480.0n \
+        sb=480.0n sca=0 scb=0 scc=0
+M1 (net8 VIN\- net10 VSS) nch l=1u w=12.0u m=37 nf=1 sd=540.0n ad=5.76e-12 \
+        as=5.76e-12 pd=24.96u ps=24.96u nrd=0.0225 nrs=0.0225 sa=480.0n \
+        sb=480.0n sca=0 scb=0 scc=0
+M6 (VOUT outi VDD VDD) pch l=800n w=62.0u m=20 nf=1 sd=540.0n ad=2.976e-11 \
+        as=2.976e-11 pd=124.96u ps=124.96u nrd=0.00435484 nrs=0.00435484 \
+        sa=480.0n sb=480.0n sca=0 scb=0 scc=0
+M3 (net8 net8 VDD VDD) pch l=2u w=8u m=20 nf=1 sd=540.0n ad=3.84e-12 \
+        as=3.84e-12 pd=16.96u ps=16.96u nrd=0.03375 nrs=0.03375 sa=480.0n \
+        sb=480.0n sca=0 scb=0 scc=0
+M4 (outi net8 VDD VDD) pch l=2u w=8u m=20 nf=1 sd=540.0n ad=3.84e-12 \
+        as=3.84e-12 pd=16.96u ps=16.96u nrd=0.03375 nrs=0.03375 sa=480.0n \
+        sb=480.0n sca=0 scb=0 scc=0
+C0 (TOP VOUT) mimcap_2p0_sin lt=25.01u wt=25.01u mf=1 mismatchflag=1
+C1 (TOP VOUT) mimcap_2p0_sin lt=25.01u wt=25.01u mf=1 mismatchflag=1
+R1 (outi TOP ) rppolyhri l=4.085u w=4.4u mf=(1) m=1 mismatchflag=1
+
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub
